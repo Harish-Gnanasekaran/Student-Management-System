@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+
+<head>
+    <title>Add Student</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="container mt-5">
+
+    <h2 class="text-center mb-4">Add Student</h2>
+
+    <form action="/saveStudent" method="post">
+
+        <div class="mb-3">
+            <label class="form-label">Student Name</label>
+            <input
+                    type="text"
+                    name="name"
+                    class="form-control"
+                    placeholder="Enter Student Name">
+        </div>
+
+        <div class="mb-3">
+            <label class="form-label">Department</label>
+            <input
+                    type="text"
+                    name="department"
+                    class="form-control"
+                    placeholder="Enter Department">
+        </div>
+
+        <button class="btn btn-primary">
+            Save Student
+        </button>
+
+        <a href="/" class="btn btn-secondary">
+            Back
+        </a>
+
+    </form>
+
+</div>
+
+</body>
+</html>
